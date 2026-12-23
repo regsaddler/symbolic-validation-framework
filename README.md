@@ -102,7 +102,7 @@ implemented capabilities.
 
 ## License
 
-[MIT License](LICENSE.txt) © 2025
+[MIT License](LICENSE) © 2025 Difference Theory LLC
 
 ---
 
